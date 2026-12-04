@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GeckoTap</string>
+    <string name="widget_name">GeckoTap Solana Pulse</string>
+    <string name="widget_description">Live SOL price &amp; top CoinGecko Solana long-tail pool radar on your home screen.</string>
+</resources>

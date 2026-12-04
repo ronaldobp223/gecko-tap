@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: geckotap-proxy
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: COINGECKO_API_KEY
+        sync: false
+      - key: COINGECKO_API_TIER
+        value: pro
+      - key: SOLANA_MAINNET_RPC
+        value: https://api.mainnet-beta.solana.com
+      - key: SOLANA_DEVNET_RPC
+        value: https://api.devnet.solana.com
+      - key: CACHE_TTL_MS
+        value: "45000"

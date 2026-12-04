@@ -1,0 +1,53 @@
+# Solana dApp Store Publisher Portal readiness manifest
+# See: https://docs.solanamobile.com/dapp-publishing/overview
+publisher:
+  name: GeckoTap Labs
+  website: https://github.com/geckotap/gecko-tap
+  email: builder@geckotap.app
+  support_email: builder@geckotap.app
+
+app:
+  name: GeckoTap
+  address: ""
+  android_package: com.geckotap.seeker
+  urls:
+    license_url: https://github.com/geckotap/gecko-tap/blob/main/LICENSE
+    copyright_url: https://github.com/geckotap/gecko-tap/blob/main/LICENSE
+    privacy_policy_url: https://github.com/geckotap/gecko-tap/blob/main/PRIVACY.md
+    website: https://github.com/geckotap/gecko-tap
+  media:
+    - purpose: icon
+      uri: ./assets/icon-512.png
+
+release:
+  address: ""
+  media:
+    - purpose: icon
+      uri: ./assets/icon-512.png
+  files:
+    - purpose: install
+      uri: ../app/build/outputs/apk/release/GeckoTap-release.apk
+  catalog:
+    en-US:
+      name: GeckoTap
+      short_description: Solana Pay QR & NFC Shield + Long-Tail Radar powered by CoinGecko
+      long_description: >
+        GeckoTap is a phone-native Solana Seeker companion built with Kotlin, Jetpack Compose,
+        and Seeker Connect. Scan any Solana Pay QR code or tap an NFC payment card to run a
+        real-time CoinGecko Onchain liquidity and fair-value shield with haptic risk warnings
+        before signing via Seeker Connect / Mobile Wallet Adapter. Includes a live Solana
+        long-tail pool radar, interactive 24h OHLCV charts, background price alerts, and a
+        native Android home-screen pulse widget. Data by CoinGecko.
+      new_in_version: Initial Long Tail Hackathon release with CameraX QR Shield, NFC Tap, Home Widget, Background Sentinel, and Seeker Connect MWA signing.
+      saga_features: >
+        Native Seeker Connect & Mobile Wallet Adapter signing, Seeker hardware & Genesis Token / SKR
+        recognition, CameraX QR Shield, Android NFC NDEF reader/writer, haptic risk alerts, and
+        live Home-Screen Widget.
+
+solana_mobile_dapp_publisher_portal:
+  google_store_package: ""
+  testing_instructions: >
+    1. Install the APK and switch cluster to Devnet in Wallet tab (default).
+    2. Tap Scan & Tap tab to scan any Solana Pay QR / NFC tag or press the Quick Demo Scan buttons.
+    3. Connect via Seeker Connect / MWA (Seed Vault, Phantom, Solflare, or Solana Fake Wallet).
+    4. Tap Sign & Pay via Seeker Connect to verify real on-chain MWA transaction signing.

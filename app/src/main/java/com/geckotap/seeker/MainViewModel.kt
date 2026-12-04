@@ -267,6 +267,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             it.copy(
                 selectedTab = 0,
                 isShieldLoading = true,
+                shieldResult = null,
                 errorMessage = null,
                 txBanner = null,
             )

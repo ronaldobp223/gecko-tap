@@ -156,6 +156,10 @@ export function createApp(config: AppConfig) {
       }
 
       const token = await cg.getTokenDetails(targetMint);
+      if (parsed.splToken && (!Number.isFinite(token.priceUsd) || token.priceUsd <= 0)) {
+        res.status(502).json({ error: "No market price is available for the requested SPL token" });
+        return;
+      }
       const amount = parsed.amount ?? null;
       const estimatedUsd = amount !== null ? amount * token.priceUsd : null;
       const estimatedVnd = amount !== null ? amount * token.priceVnd : null;

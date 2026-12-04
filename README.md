@@ -51,7 +51,7 @@ Every pool and scanned token passes through our deterministic **Long-Tail Risk S
 - **Official Template Foundation:** Scaffolded directly via `npx solana-mobile@latest create gecko-tap --template kotlin-compose-minimal` (Native Kotlin, Jetpack Compose, Material 3, Android SDK 37).
 - **Seeker Connect + Mobile Wallet Adapter (MWA):** Uses `com.solanamobile:seeker-connect:0.2.0` (`MwaSeekerLink`, `SharedPreferencesAuthorizationCache`, `SeekerConnectButton`, `SeekerConnectDialogs`) for:
   - 1-tap wallet authorization & session restore across Seed Vault (Seeker), Phantom, Solflare, and Solana Mobile Fake Wallet.
-  - Real `signMessages` (Sign-In With Solana ownership proof).
+  - Wallet ownership proof through `signMessages` with an app-specific test message.
   - Real `signAndSendTransactions` using our pure-Kotlin Solana legacy transaction serializer (`SolanaTxBuilder.kt`) constructing verified `SystemProgram::Transfer` + optional `SPL Memo v2` transactions with live `getLatestBlockhash` + `minContextSlot`, returning clickable **Solscan** links on Devnet or Mainnet-Beta.
 - **Seeker Hardware, SGT & SKR Awareness:** Detects Solana Seeker hardware (`Build.MODEL`) and inspects connected wallet Token-2022 accounts for **Seeker Genesis Token (SGT)** and **SKR** holdings.
 - **Solana dApp Store Readiness:** Includes [`publishing/config.yaml`](./publishing/config.yaml), [`publishing/assets/icon-512.png`](./publishing/assets/icon-512.png), [`PRIVACY.md`](./PRIVACY.md), and [`LICENSE`](./LICENSE).

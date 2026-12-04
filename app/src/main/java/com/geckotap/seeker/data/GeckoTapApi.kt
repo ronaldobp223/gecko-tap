@@ -650,8 +650,15 @@ class GeckoTapApi(private val store: PreferencesStore) {
             else -> "So11111111111111111111111111111111111111112"
         }
 
-        val token = runCatching { fetchPublicTokenFallback(mintToInspect) }
-            .getOrElse { fetchPublicTokenFallback("So11111111111111111111111111111111111111112") }
+        val token = if (isSolPay) {
+            fetchPublicTokenFallback(mintToInspect)
+        } else {
+            runCatching { fetchPublicTokenFallback(mintToInspect) }
+                .getOrElse { fetchPublicTokenFallback("So11111111111111111111111111111111111111112") }
+        }
+        check(splMint == null || (token.priceUsd.isFinite() && token.priceUsd > 0.0)) {
+            "No market price is available for the requested SPL token"
+        }
         val resolvedKind = if (isSolPay) "SOLANA_PAY" else if (token.mint == recipient) "TOKEN_MINT" else "WALLET"
 
         return ShieldInspection(

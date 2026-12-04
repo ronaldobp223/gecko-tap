@@ -5,7 +5,7 @@ plugins {
 
 val defaultProxyUrl: String = (project.findProperty("GECKOTAP_PROXY_URL") as String?)
     ?: System.getenv("GECKOTAP_PROXY_URL")
-    ?: "http://127.0.0.1:3001"
+    ?: "https://geckotap-proxy.vercel.app"
 
 android {
     namespace = "com.geckotap.seeker"

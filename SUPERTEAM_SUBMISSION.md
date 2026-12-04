@@ -16,6 +16,6 @@ CoinGecko supplies spot prices, Solana pool and token data, and OHLCV history. T
 
 **Android APK** — [GeckoTap-v1.0.0.apk](https://raw.githubusercontent.com/ronaldobp223/gecko-tap/main/releases/GeckoTap-v1.0.0.apk)
 
-**Demo video** — [GeckoTap on YouTube](https://youtu.be/WwF_5E-1eDk)
+**Demo video** — [GeckoTap on YouTube with English narration](https://youtu.be/0I59Jb5pBIc)
 
 **Hosted backend** — [GeckoTap CoinGecko proxy](https://geckotap-proxy.vercel.app/health)

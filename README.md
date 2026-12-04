@@ -11,7 +11,7 @@
 ## Installable APK & Demo
 
 - **Android APK (v1.0.0):** [Download GeckoTap](./releases/GeckoTap-v1.0.0.apk)
-- **Demo:** [Watch the 48-second Android and Fake Wallet walkthrough](https://youtu.be/WwF_5E-1eDk).
+- **Demo:** [Watch the narrated 48-second Android and Fake Wallet walkthrough](https://youtu.be/0I59Jb5pBIc).
 - **Hosted proxy:** The APK defaults to the [GeckoTap CoinGecko proxy](https://geckotap-proxy.vercel.app/health). It currently uses public CoinGecko and GeckoTerminal data.
 - **Wallet test:** Install an MWA-compatible wallet or the [Solana Mobile Fake Wallet](https://github.com/solana-mobile/mobile-wallet-adapter/releases). In GeckoTap, select **Devnet** on the **Wallet** tab, connect the wallet, and tap **Sign Proof** to approve a test message. A funded Devnet wallet is needed to broadcast a test SOL payment.
 - **CoinGecko:** The APK falls back to public CoinGecko and GeckoTerminal endpoints when the proxy is unavailable. Configure the proxy below to use Analyst endpoints such as Megafilter. Public endpoints are subject to their own rate limits.
